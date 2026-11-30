@@ -1,0 +1,18 @@
+# Cabal build artifacts
+dist/
+dist-newstyle/
+
+# GHC artifacts
+*.hi
+*.o
+*.dyn_hi
+*.dyn_o
+
+# Zed editor
+.zed/
+
+# macOS
+.DS_Store
+
+# Haskell Stack (if used)
+.stack-work/
