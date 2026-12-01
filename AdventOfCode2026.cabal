@@ -81,7 +81,9 @@ executable AdventOfCode2026
       ParserJourney.TypeClasses.IsSpace
       ParserJourney.TypeClasses.ToDigit
       Parser
+      Part
       Day1.Day1
+
 
 
     -- LANGUAGE extensions used by modules in this package.
@@ -89,7 +91,8 @@ executable AdventOfCode2026
 
     -- Other library packages from which modules are imported.
     build-depends:    base ^>=4.18.3.0,
-                      text
+                      text,
+                      containers
 
     -- Directories containing source files.
     hs-source-dirs:
