@@ -6,18 +6,16 @@ import           Data.Ord        (comparing)
 import           Parser
 import           Part            (Part (..))
 import           Prelude         hiding (lines)
-import           System.IO       (readFile')
 
-parseDay1 :: String -> Map.Map Integer Int
-parseDay1 inp = runAOCParser $ do
-  (integers, _) <- parseFile (lines integer) inp "test.txt"
+parseDay1 :: FilePath -> IO (Map.Map Integer Int)
+parseDay1 filename = do
+  (integers, _) <- parseFile (lines integer) filename
   pure $ Map.fromListWith (+) [(x, 1) | x <- integers]
 
 solve1 :: Part -> IO ()
 solve1 part = do
-  content      <- readFile' "app/Day1/input.txt"
-  let parsed     = Map.toList (parseDay1 content)
-      ordering = case part of
+  parsed <- Map.toList <$> parseDay1 "app/Day1/input.txt"
+  let ordering = case part of
                     Part1 -> flip $ comparing snd
                     Part2 -> comparing snd
       top3 = take 3 $ sortBy ordering parsed
