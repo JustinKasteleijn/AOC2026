@@ -1,5 +1,3 @@
-{-# LANGUAGE InstanceSigs #-}
-
 module Day2.Day2 where
 
 import           Control.Applicative       hiding (many, some)
@@ -16,16 +14,18 @@ data Color
   | Green
   | Blue
   | Violet
-  deriving (Show, Eq, Bounded, Ord, Enum)
+  deriving (Show, Eq, Bounded, Enum)
 
-distance :: Color -> Color -> Int
+distance
+  :: (Bounded a, Eq a, Enum a)
+  => a
+  -> a
+  -> Int
 distance x y
-  | x == y = fromEnum (maxBound :: Color) + 1
-  | otherwise =
-      let n  = fromEnum (maxBound :: Color) + 1
-          x' = fromEnum x
-          y' = fromEnum y
-       in (y' - x') `mod` n
+  | x == y    = n
+  | otherwise = (fromEnum y - fromEnum x) `mod` n
+ where
+   n = fromEnum (maxBound :: Color) + 1
 
 pColor :: Monad m => ParserT String ParseError m Color
 pColor = (Red <$ char 'r')

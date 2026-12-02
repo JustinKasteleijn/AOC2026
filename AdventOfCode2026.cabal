@@ -81,6 +81,7 @@ executable AdventOfCode2026
       ParserJourney.TypeClasses.IsSpace
       ParserJourney.TypeClasses.ToDigit
       Parser
+      AOCUtils
       Part
       Day1.Day1
       Day2.Day2
