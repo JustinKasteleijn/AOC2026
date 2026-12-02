@@ -1,3 +1,5 @@
+{-# LANGUAGE ScopedTypeVariables #-}
+
 module Day2.Day2 where
 
 import           Control.Applicative       hiding (many, some)
@@ -17,7 +19,7 @@ data Color
   deriving (Show, Eq, Bounded, Enum)
 
 distance
-  :: (Bounded a, Eq a, Enum a)
+  :: forall a. (Bounded a, Eq a, Enum a)
   => a
   -> a
   -> Int
@@ -25,7 +27,7 @@ distance x y
   | x == y    = n
   | otherwise = (fromEnum y - fromEnum x) `mod` n
  where
-   n = fromEnum (maxBound :: Color) + 1
+   n = fromEnum (maxBound :: a) + 1
 
 pColor :: Monad m => ParserT String ParseError m Color
 pColor = (Red <$ char 'r')
