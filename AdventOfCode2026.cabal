@@ -83,6 +83,7 @@ executable AdventOfCode2026
       Parser
       Part
       Day1.Day1
+      Day2.Day2
 
 
 

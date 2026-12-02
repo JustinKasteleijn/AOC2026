@@ -9,7 +9,7 @@ import           Prelude         hiding (lines)
 
 parseDay1 :: FilePath -> IO (Map.Map Integer Int)
 parseDay1 filename = do
-  (integers, _) <- parseFile (lines integer) filename
+  (integers, _) <- parseFile (lines1 integer) filename
   pure $ Map.fromListWith (+) [(x, 1) | x <- integers]
 
 solve1 :: Part -> IO ()
