@@ -46,10 +46,3 @@ solve part = do
              Part1 -> Red : inp
              Part2 -> sortOn (negate . fromEnum) (Red : inp)
   print $ sum $ zipWith distance inp' (tail inp')
-
-
--- solve2 :: IO ()
--- solve2 = do
---   content <- readFile "app/Day2/input.txt"
---   let input = sortOn (negate . fromEnum) (map toColor (init ('r' : content)))
---   print $ sum $ zipWith distance input (tail input)
