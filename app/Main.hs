@@ -1,7 +1,7 @@
 module Main where
 
-import           Day2.Day2
+import           Day3.Day3
 import           Part      (Part (..))
 
 main :: IO ()
-main = solve Part2
+main = solve
