@@ -9,12 +9,9 @@ module Parser (
 
 import           Data.Functor.Identity     (Identity (runIdentity))
 import           ParserJourney.Combinators
-import           ParserJourney.Parsable    (Parsable (Elem))
 import           ParserJourney.Parser
-import           ParserJourney.ParserError (ParserError)
-import           ParserJourney.ParserInput (Positioned)
 
-type AOCParser a = Parser String a
+type AOCParser a = ParserT
 
 runAOCParser :: Identity a -> a
 runAOCParser = runIdentity

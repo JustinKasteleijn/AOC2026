@@ -1,14 +1,14 @@
 module Main where
 
-import           Day5.Day5
-import           Part           (Part (..))
+import           Day5.Day5Refactor
+import           Part              (Part (..))
 import           System.CPUTime
 import           Text.Printf
 
 main :: IO ()
 main = do
   s <- getCPUTime
-  solve Part2
+  solve
   e <- getCPUTime
 
   let elapsed = fromIntegral (e - s) / 1e12 :: Double

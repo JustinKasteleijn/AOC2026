@@ -2,8 +2,6 @@
 
 module AOCUtils where
 
-import           Data.List (nub)
-
 windows :: [a] -> [(a,a)]
 windows xs = zip xs (tail xs)
 
