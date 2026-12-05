@@ -1,3 +1,5 @@
+{-# LANGUAGE FlexibleContexts #-}
+
 module Parser (
     module ParserJourney.Combinators,
     module ParserJourney.Parser,
@@ -7,7 +9,10 @@ module Parser (
 
 import           Data.Functor.Identity     (Identity (runIdentity))
 import           ParserJourney.Combinators
+import           ParserJourney.Parsable    (Parsable (Elem))
 import           ParserJourney.Parser
+import           ParserJourney.ParserError (ParserError)
+import           ParserJourney.ParserInput (Positioned)
 
 type AOCParser a = Parser String a
 

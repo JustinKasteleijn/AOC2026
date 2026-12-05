@@ -87,8 +87,7 @@ executable AdventOfCode2026
       Day2.Day2
       Day3.Day3
       Day4.Day4
-
-
+      Day5.Day5
 
     -- LANGUAGE extensions used by modules in this package.
     -- other-extensions:

@@ -16,4 +16,5 @@ hasNoDups = f []
                  && f (x : acc) xs
 
 atMostOne :: Eq a => [a] -> Bool
-atMostOne = (<= 1) . length . nub
+atMostOne []     = True
+atMostOne (x:xs) = all (== x) xs
