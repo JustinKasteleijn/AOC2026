@@ -89,6 +89,9 @@ executable AdventOfCode2026
       Day4.Day4
       Day5.Day5
       Day5.Day5Refactor
+      Day6.Day6
+      Day7.Day7
+      Day8.Day8
 
     -- LANGUAGE extensions used by modules in this package.
     -- other-extensions:
@@ -99,7 +102,9 @@ executable AdventOfCode2026
                       containers,
                       unordered-containers,
                       linear,
-                      split
+                      split,
+                      transformers,
+                      array
 
     -- Directories containing source files.
     hs-source-dirs:

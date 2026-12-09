@@ -1,7 +1,7 @@
 module Main where
 
-import           Day5.Day5Refactor
-import           Part              (Part (..))
+import           Day8.Day8
+import           Part           (Part (..))
 import           System.CPUTime
 import           Text.Printf
 
