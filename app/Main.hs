@@ -1,6 +1,6 @@
 module Main where
 
-import           Day8.Day8
+import           Day10.Day10
 import           Part           (Part (..))
 import           System.CPUTime
 import           Text.Printf
